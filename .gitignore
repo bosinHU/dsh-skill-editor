@@ -14,3 +14,6 @@ build/
 
 # 系统杂项
 .DS_Store
+
+# 本地私有配置（勿提交）
+cordis.patch.yml

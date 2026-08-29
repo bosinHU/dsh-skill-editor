@@ -71,10 +71,10 @@ dsh-skill-editor/
 **Q: 系统/内置技能为什么不能改？**
 防止误改内置技能导致 dsh 异常。如需修改，请在本地 `~/.dsh/skills` 下新建同名技能，或改用本地副本。
 
-## 🤝 贡献
-
-欢迎提 Issue、PR。贡献前请阅读 [CONTRIBUTING.md](./CONTRIBUTING.md) 与 [行为准则](./CODE_OF_CONDUCT.md)。
-
 ## 📄 License
 
 [MIT](./LICENSE) © 2025 [bosinHU](https://github.com/bosinHU)
+
+---
+
+所有代码内容由 dsh 自主完成。
