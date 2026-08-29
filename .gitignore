@@ -1,0 +1,16 @@
+# 依赖
+node_modules/
+
+# 构建产物
+*.tgz
+dist/
+build/
+
+# 日志与临时文件
+*.log
+*.bak
+*.tmp
+*.swp
+
+# 系统杂项
+.DS_Store
