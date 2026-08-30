@@ -10,6 +10,28 @@
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./package.json": "./package.json"
   },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "skill",
+    "skill-editor",
+    "settings"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bosinHU/dsh-skill-editor.git"
+  },
+  "homepage": "https://github.com/bosinHU/dsh-skill-editor",
+  "bugs": {
+    "url": "https://github.com/bosinHU/dsh-skill-editor/issues"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
