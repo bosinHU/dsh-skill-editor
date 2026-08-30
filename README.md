@@ -23,9 +23,13 @@
 ## 📦 安装
 
 ```bash
-# 直接从 GitHub 仓库安装
+# 从 npm 安装（推荐，与 1024 Store 同源）
+dsh plugin --profile web add dsh-skill-editor
+# 或直接从 GitHub 仓库安装
 dsh plugin --profile web add https://github.com/bosinHU/dsh-skill-editor
 ```
+
+npm 包：[dsh-skill-editor@0.1.0](https://www.npmjs.com/package/dsh-skill-editor)（MIT）
 
 > 本插件在 `dsh.client.platform: web` 下自动注入，无需手动改 `cordis.patch.yml`。
 
